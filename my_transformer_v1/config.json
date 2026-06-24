@@ -1,0 +1,6 @@
+{
+    "vocab_size": 32,
+    "d_model": 16,
+    "architecture_version": "1.0",
+    "author": "Student"
+}
